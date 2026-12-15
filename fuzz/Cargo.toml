@@ -15,7 +15,7 @@ ekv = { path = "..", features= ["std", "log", "_test"]}
 log = { version = "0.4.29" }
 tokio = { version = "1.50.0", default-features = false, features = ["rt"] }
 critical-section = { version = "1", features = ["std"] }
-embassy-sync = "0.8"
+embassy-sync = "0.9"
 
 [[bin]]
 name = "read"
